@@ -1,9 +1,15 @@
 <img width="1919" height="1083" alt="Screenshot 2026-04-30 181316" src="https://github.com/user-attachments/assets/03a3ab16-c81e-4286-823b-cb9505c61b07" />
+halaman 1, berisi foto, deskripsi singkat skill dan kemampuan
 <img width="1919" height="1077" alt="Screenshot 2026-04-30 181336" src="https://github.com/user-attachments/assets/f2d80b49-301d-48b5-91bf-bd4278486367" />
+halaman 1, berisi foto, deskripsi singkat skill dan kemampuan
 <img width="1919" height="1081" alt="Screenshot 2026-04-30 181352" src="https://github.com/user-attachments/assets/bbaaeda6-984f-48f0-a7b6-61f3c5090881" />
+halaman 2, riwayat pendidikan dan sertifikasi
 <img width="1917" height="1083" alt="Screenshot 2026-04-30 181405" src="https://github.com/user-attachments/assets/016bf949-1ac3-4680-8ffe-e916941fa01a" />
+halaman 2, riwayat pendidikan dan sertifikasi
 <img width="1919" height="1079" alt="Screenshot 2026-04-30 181420" src="https://github.com/user-attachments/assets/f6526e5a-e3e5-4b31-9f7a-f0c76188cdf6" />
+halaman 3, riwayat project yang pernah saya kerjakan
 <img width="1916" height="1075" alt="Screenshot 2026-04-30 181435" src="https://github.com/user-attachments/assets/ec5298dd-5fbf-4e6b-be50-bced3a4f0254" />
+halaman 3, riwayat project yang pernah saya kerjakan
 <img width="1916" height="1081" alt="Screenshot 2026-04-30 181448" src="https://github.com/user-attachments/assets/d6c3bd29-b0c1-498e-a2e2-b5283a8b5bee" />
 
 
