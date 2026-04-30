@@ -1,12 +1,13 @@
-<img width="1916" height="1081" alt="Screenshot 2026-04-30 181448" src="https://github.com/user-attachments/assets/e8e5ab4d-d412-45c0-95a8-ea2e363eb4b0" />
-<img width="1916" height="1075" alt="Screenshot 2026-04-30 181435" src="https://github.com/user-attachments/assets/fb555dfd-daa8-4caf-9fd5-112a4a16d4fc" />
-<img width="1919" height="1079" alt="Screenshot 2026-04-30 181420" src="https://github.com/user-attachments/assets/7f4e6015-3cba-4bd2-9bc9-8f9f4c531bc8" />
-<img width="1917" height="1083" alt="Screenshot 2026-04-30 181405" src="https://github.com/user-attachments/assets/01e120c4-3af7-4026-b2bb-13f145947eca" />
-<img width="1919" height="1081" alt="Screenshot 2026-04-30 181352" src="https://github.com/user-attachments/assets/5ce74200-e664-46a8-8e1e-a4c9d35d8de2" />
-<img width="1919" height="1077" alt="Screenshot 2026-04-30 181336" src="https://github.com/user-attachments/assets/36e4a201-addf-4bad-9c6c-c3b2bcfd8beb" />
-<img width="1919" height="1083" alt="Screenshot 2026-04-30 181316" src="https://github.com/user-attachments/assets/9b462c29-6b1c-4f9d-885a-1cd0819e40e0" />
+<img width="1919" height="1083" alt="Screenshot 2026-04-30 181316" src="https://github.com/user-attachments/assets/03a3ab16-c81e-4286-823b-cb9505c61b07" />
+<img width="1919" height="1077" alt="Screenshot 2026-04-30 181336" src="https://github.com/user-attachments/assets/f2d80b49-301d-48b5-91bf-bd4278486367" />
+<img width="1919" height="1081" alt="Screenshot 2026-04-30 181352" src="https://github.com/user-attachments/assets/bbaaeda6-984f-48f0-a7b6-61f3c5090881" />
+<img width="1917" height="1083" alt="Screenshot 2026-04-30 181405" src="https://github.com/user-attachments/assets/016bf949-1ac3-4680-8ffe-e916941fa01a" />
+<img width="1919" height="1079" alt="Screenshot 2026-04-30 181420" src="https://github.com/user-attachments/assets/f6526e5a-e3e5-4b31-9f7a-f0c76188cdf6" />
+<img width="1916" height="1075" alt="Screenshot 2026-04-30 181435" src="https://github.com/user-attachments/assets/ec5298dd-5fbf-4e6b-be50-bced3a4f0254" />
+<img width="1916" height="1081" alt="Screenshot 2026-04-30 181448" src="https://github.com/user-attachments/assets/d6c3bd29-b0c1-498e-a2e2-b5283a8b5bee" />
 
-# Welcome to your Expo app 👋
+
+# WELCOME TO MY CV APP 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
